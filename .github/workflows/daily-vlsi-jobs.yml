@@ -1,0 +1,79 @@
+name: Daily VLSI Jobs Fetch
+
+on:
+  schedule:
+    # 03:30 UTC daily (adjust as needed)
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+    inputs:
+      company:
+        description: "Optional: single company name (exact)"
+        required: false
+        type: string
+      vlsi_only:
+        description: "Keep only VLSI-relevant jobs"
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-vlsi-jobs
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run fetcher
+        env:
+          COMPANY: ${{ inputs.company }}
+          VLSI_ONLY: ${{ inputs.vlsi_only }}
+        run: |
+          set -e
+          ARGS="--mvp-only --delay 8"
+          if [ "${VLSI_ONLY}" = "true" ] || [ "${VLSI_ONLY}" = "" ]; then
+            ARGS="$ARGS --vlsi-only"
+          fi
+          if [ -n "${COMPANY}" ]; then
+            python3 scripts/run_fetch.py --company "$COMPANY" --delay 8 $( [ "${VLSI_ONLY}" = "true" ] && echo "--vlsi-only" )
+          else
+            python3 scripts/run_fetch.py $ARGS
+          fi
+
+      - name: Show summary
+        run: |
+          echo "=== stats ==="
+          cat exports/stats.json || true
+          echo
+          echo "=== linkedin draft (first 60 lines) ==="
+          sed -n '1,60p' exports/linkedin_post_draft.txt || true
+
+      - name: Commit and push exports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exports/*.json exports/linkedin_post_draft.txt data/jobs.db || true
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: daily VLSI jobs update"
+          git push

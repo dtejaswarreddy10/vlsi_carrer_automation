@@ -1,0 +1,101 @@
+Priority_Tier,Rank,Company,Category,Region,Common_ATS,Notes,Suggested_Start
+1,1,NVIDIA,Fabless - AI/GPU,USA,Workday,Highest volume of advanced VLSI & verification roles,Yes
+1,2,AMD,Fabless - CPU/GPU,USA,Workday,Strong RTL Design + Verification + Physical Design hiring,Yes
+1,3,Broadcom,Fabless - Networking & Custom Silicon,USA,Workday,Custom ASICs and networking chips,Yes
+1,4,Qualcomm,Fabless - Mobile SoC,USA,Workday,Classic SoC design and modem roles,Yes
+1,5,Intel,IDM + Foundry,USA,Workday,Large volume across CPU Foundry AI and process,Yes
+1,6,Marvell Technology,Fabless - Data Center & Connectivity,USA,Greenhouse / Workday,Good mid-large signal for design roles,Yes
+1,7,Texas Instruments,Analog + Embedded,USA,Workday,Strong analog mixed-signal and embedded,Yes
+1,8,Analog Devices,Analog + Mixed-Signal,USA,Workday,High quality analog and mixed-signal roles,Yes
+1,9,Micron Technology,Memory - DRAM/HBM,USA,Eightfold,Growing design and verification hiring,Yes
+1,10,Synopsys,EDA + IP,USA,Greenhouse / Lever,Pure VLSI talent magnet (tools + IP),Yes
+1,11,Cadence Design Systems,EDA + IP,USA,Greenhouse / Lever,EDA tools and IP - high VLSI relevance,Yes
+1,12,GlobalFoundries,Foundry,USA,Workday,Process technology and design enablement,Yes
+2,13,TSMC,Foundry,Taiwan,Custom / Workday,World's largest foundry - process & design support,No
+2,14,Samsung Electronics,IDM + Foundry + Memory,South Korea,Custom,Broad hiring across memory foundry and logic,No
+2,15,SK Hynix,Memory - DRAM/HBM,South Korea,Custom,Strong HBM and memory design focus,No
+2,16,ASML,Equipment - Lithography,Netherlands,Workday,Critical EUV lithography equipment,No
+2,17,Applied Materials,Equipment,USA,Workday,Deposition etch and process equipment,No
+2,18,Lam Research,Equipment,USA,Workday,Etch and deposition leadership,No
+2,19,KLA Corporation,Equipment - Metrology,USA,Workday,Inspection and metrology tools,No
+2,20,MediaTek,Fabless - Mobile/SoC,Taiwan,Custom,High volume Asia-based SoC hiring,No
+2,21,Arm,IP - Architecture,UK / USA,Greenhouse / Workday,CPU architecture and IP licensing,No
+2,22,Infineon Technologies,Power + Automotive,Germany,Workday,Power semiconductors and automotive,No
+2,23,NXP Semiconductors,Automotive + Embedded,Netherlands,Workday,Automotive and secure embedded,No
+2,24,STMicroelectronics,Analog + Power + MCU,Europe (Switzerland/France/Italy),Workday / Eightfold,Broad IDM with strong analog,No
+2,25,Renesas Electronics,Automotive + MCU,Japan,Custom,Automotive microcontrollers,No
+2,26,ON Semiconductor,Power + Analog,USA,Workday,Power management and analog,No
+2,27,Monolithic Power Systems (MPS),Power Management,USA,Greenhouse,Power ICs for AI and servers,No
+2,28,Realtek,Connectivity + Consumer,Taiwan,Custom,Wi-Fi Ethernet and consumer chips,No
+2,29,OmniVision (Will Semiconductor),Image Sensors,China / USA,Custom,CMOS image sensors,No
+2,30,Silicon Labs,IoT + Connectivity,USA,Greenhouse,Mixed-signal IoT connectivity,No
+2,31,Lattice Semiconductor,FPGA,USA,Greenhouse,Low-power FPGA,No
+2,32,Microchip Technology,MCU + Analog,USA,Workday,Embedded controllers and analog,No
+3,33,Astera Labs,Connectivity - PCIe/CXL,USA,Greenhouse / Ashby,High-speed connectivity for AI,No
+3,34,Credo Technology,Connectivity - SerDes,USA,Greenhouse,High-speed SerDes and connectivity,No
+3,35,Cirrus Logic,Audio + Mixed-Signal,USA,Greenhouse,Audio and mixed-signal ICs,No
+3,36,Ambarella,AI Vision SoC,USA,Greenhouse,Edge AI and vision processors,No
+3,37,Novatek,Display Drivers + SoC,Taiwan,Custom,Display and consumer SoCs,No
+3,38,Himax Technologies,Display Drivers,Taiwan,Custom,Display driver ICs,No
+3,39,Global Unichip (GUC),ASIC Design Services,Taiwan,Custom,ASIC design services,No
+3,40,Alchip Technologies,ASIC Design Services,Taiwan,Custom,High-performance ASIC design,No
+3,41,Andes Technology,RISC-V IP,Taiwan,Custom,RISC-V processor IP,No
+3,42,SiFive,RISC-V IP,USA,Greenhouse / Lever,RISC-V cores and platforms,No
+3,43,Tenstorrent,AI Accelerators,Canada / USA,Greenhouse,AI chip design,No
+3,44,Cerebras Systems,AI Accelerators,USA,Greenhouse,Wafer-scale AI processors,No
+3,45,Rambus,IP - Memory & Security,USA,Greenhouse,Memory interface and security IP,No
+3,46,CEVA,IP - DSP & Connectivity,USA,Greenhouse,DSP and wireless IP,No
+3,47,Arteris,IP - NoC,USA,Greenhouse,Network-on-Chip IP,No
+3,48,Siemens EDA (Mentor),EDA,USA / Germany,Workday,EDA tools (Calibre etc.),No
+3,49,Tokyo Electron,Equipment,Japan,Custom,Semiconductor process equipment,No
+3,50,Advantest,Test Equipment,Japan,Custom,Automated test equipment,No
+3,51,UMC (United Microelectronics),Foundry,Taiwan,Custom,Mature and specialty foundry,No
+3,52,SMIC,Foundry,China,Custom,China's leading foundry,No
+3,53,Hua Hong Semiconductor,Foundry,China,Custom,Specialty foundry,No
+3,54,Tower Semiconductor,Foundry,Israel / USA,Workday,Specialty analog and RF foundry,No
+3,55,ASE Technology,OSAT - Packaging,Taiwan,Custom,Advanced packaging and testing,No
+3,56,Amkor Technology,OSAT - Packaging,USA / Korea,Workday,Packaging and test services,No
+3,57,Kioxia,Memory - NAND,Japan,Custom,NAND flash memory,No
+3,58,Western Digital,Memory - NAND/Storage,USA,Workday,Flash and storage solutions,No
+3,59,Wolfspeed,Power - SiC,USA,Workday,Silicon Carbide power devices,No
+3,60,Rohm Semiconductor,Power + Analog,Japan,Custom,Power and analog devices,No
+3,61,Vishay Intertechnology,Discrete + Analog,USA,Workday,Discretes and passive components,No
+3,62,Diodes Incorporated,Discrete + Analog,USA,Workday,Discretes and analog,No
+3,63,MaxLinear,Connectivity + Broadband,USA,Greenhouse,Broadband and connectivity,No
+3,64,Semtech,Analog + Connectivity,USA,Greenhouse,Analog and LoRa technology,No
+3,65,Power Integrations,Power Conversion,USA,Greenhouse,Power conversion ICs,No
+3,66,Nordic Semiconductor,Wireless IoT,Norway,Greenhouse,Bluetooth and low-power wireless,No
+3,67,Qorvo,RF + Connectivity,USA,Workday,RF solutions,No
+3,68,Skyworks Solutions,RF + Connectivity,USA,Workday,RF and analog semiconductors,No
+3,69,Cirrus Logic,Audio Mixed-Signal,USA,Greenhouse,Already listed earlier - audio focus,No
+3,70,Silicon Motion,Storage Controllers,Taiwan / USA,Custom,NAND controllers,No
+3,71,Phison Electronics,Storage Controllers,Taiwan,Custom,SSD controllers,No
+3,72,Montage Technology,Memory Interface,China,Custom,Memory interface chips,No
+3,73,GigaDevice,MCU + Flash,China,Custom,MCU and NOR flash,No
+3,74,Will Semiconductor (OmniVision),Image Sensors,China,Custom,Image sensors parent,No
+3,75,Cambricon,AI Accelerators,China,Custom,AI chip design (China),No
+3,76,Moore Threads,GPU,China,Custom,GPU design (China),No
+3,77,Iluvatar CoreX,GPU,China,Custom,GPU design,No
+3,78,Biren Technology,AI Accelerators,China,Custom,AI accelerators,No
+3,79,Horizon Robotics,Automotive AI,China,Custom,Automotive AI chips,No
+3,80,Black Sesame Technologies,Automotive AI,China,Custom,Automotive processors,No
+3,81,Empyrean Technology,EDA,China,Custom,Chinese EDA tools,No
+3,82,X-FAB,Foundry - Specialty,Europe,Custom,Specialty analog foundry,No
+3,83,DB HiTek,Foundry,South Korea,Custom,Specialty foundry,No
+3,84,Vanguard International Semiconductor (VIS),Foundry,Taiwan,Custom,Specialty foundry,No
+3,85,Powerchip Semiconductor,Foundry + Memory,Taiwan,Custom,Foundry and specialty memory,No
+3,86,Nanya Technology,Memory - DRAM,Taiwan,Custom,DRAM memory,No
+3,87,Winbond Electronics,Memory,Taiwan,Custom,Specialty memory,No
+3,88,Macronix,Memory - NOR/NAND,Taiwan,Custom,Non-volatile memory,No
+3,89,eMemory Technology,IP - Memory,Taiwan,Custom,Embedded memory IP,No
+3,90,Faraday Technology,ASIC Design Services,Taiwan,Custom,ASIC design services,No
+3,91,Sankalp Semiconductor,Design Services,India,Custom,VLSI design services (India),No
+3,92,MosChip Technologies,Design Services + SoC,India,Custom,VLSI and SoC design (India),No
+3,93,Tata Elxsi,Design Services,India,Custom,VLSI and embedded services,No
+3,94,HCL Technologies (VLSI),Design Services,India,Custom,Large VLSI services arm,No
+3,95,Wipro (VLSI/Semiconductor),Design Services,India,Custom,Semiconductor design services,No
+3,96,Aura Semiconductor,Analog + Mixed-Signal,India,Custom,Analog design (India),No
+3,97,Saankhya Labs,Communication SoC,India,Custom,Communication chips,No
+3,98,Open-Silicon (SiFive),ASIC Design,USA / India,Greenhouse,ASIC design services,No
+3,99,Achronix,FPGA + eFPGA,USA,Greenhouse,High-performance FPGA,No
+3,100,QuickLogic,FPGA + eFPGA,USA,Greenhouse,Embedded FPGA solutions,No

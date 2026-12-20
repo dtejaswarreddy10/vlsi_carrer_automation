@@ -1,0 +1,13 @@
+Rank,Company,Career_Portal_URL,ATS_Type,Board_Slug_or_Tenant,Notes,Difficulty
+1,NVIDIA,https://jobs.nvidia.com/careers,Workday / Custom (jobs.nvidia.com),nvidia,High volume. Uses jobs.nvidia.com (Workday backend with custom front),Medium
+2,AMD,https://careers.amd.com,iCIMS,careers-amd.icims.com,Uses iCIMS. careers.amd.com is the front,Medium-Hard
+3,Broadcom,https://broadcom.wd1.myworkdayjobs.com/External_Career,Workday,broadcom.wd1,Clear Workday. Good for scraping practice,Medium
+4,Qualcomm,https://careers.qualcomm.com,Custom / Workday-like,qualcomm,careers.qualcomm.com. Often needs careful handling,Medium
+5,Intel,https://intel.wd1.myworkdayjobs.com/External,Workday,intel.wd1,Standard Workday,Medium
+6,Marvell Technology,https://marvell.wd1.myworkdayjobs.com/MarvellCareers,Workday,marvell.wd1,Clear Workday instance,Medium
+7,Texas Instruments,https://careers.ti.com,Custom (Oracle Cloud HCM style),ti,careers.ti.com. Not pure Workday,Harder
+8,Analog Devices,https://analogdevices.wd1.myworkdayjobs.com/External,Workday,analogdevices.wd1,Workday,Medium
+9,Micron Technology,https://micron.eightfold.ai/careers,Eightfold,micron,Confirmed Eightfold AI platform,Medium
+10,Synopsys,https://careers.synopsys.com,Custom (Phenom / similar),synopsys,careers.synopsys.com. Good volume of VLSI roles,Medium
+11,Cadence Design Systems,https://www.cadence.com/en_US/home/company/careers.html,Greenhouse / Custom,cadence,Often Greenhouse or similar. Verify live,Easy-Medium
+12,GlobalFoundries,https://gfoundries.wd1.myworkdayjobs.com/External,Workday,gfoundries.wd1,Typical Workday,Medium

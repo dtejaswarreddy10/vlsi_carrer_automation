@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# Keep jobs.db committed for GitHub Actions state persistence (free/simple).
+# If you switch to Supabase/D1 later, ignore DB again.
+data/*.db-shm
+data/*.db-wal
+exports/_smoke/
+.env
+.venv/
