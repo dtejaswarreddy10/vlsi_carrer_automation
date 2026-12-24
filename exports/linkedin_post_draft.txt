@@ -1,1 +1,23 @@
-No new VLSI jobs found today.
+New VLSI jobs (9 found) - daily update
+
+Analog Devices:
+- Analog Design Engineer Intern | US, AZ, Chandler, East Elliot [Analog]
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180
+- Sr. Supervisor, PCB Layout Engineering | Philippines, Cavite (jp)
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/Philippines-Cavite-jp/Sr-Supervisor--PCB-Layout-Engineering_R269754
+- Design Verification Engineering Intern | US, AZ, Chandler, East Elliot [Verification]
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1
+- Staff Engineer, Design Verification Engineering | India, Bangalore, RMZ [Verification]
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-RMZ/Staff-Engineer--Design-Verification-Engineering_R265644
+- Designer I, PCB Layout Engineering | Thailand, Chon Buri
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/Thailand-Chon-Buri/Designer-I--PCB-Layout-Engineering_R269650
+- Associate Engineer, Industrial Engineering | Philippines, Cavite, GTC
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/Philippines-Cavite-GTC/Associate-Engineer--Industrial-Engineering_R267581
+- Senior PCB Layout Design Engineer | US, MA, Chelmsford, Elizabeth
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/Designer--PCB-Layout-Engineering_R267543
+- Associate PM, Project / Program Management (Admin) | Philippines, Cavite, GTC
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/Philippines-Cavite-GTC/Associate-PM--Project---Program-Management--Admin-_R266513
+- Senior Designer, PCB Layout Engineering | Thailand, Chon Buri
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/Thailand-Chon-Buri/Senior-Designer--PCB-Layout-Engineering_R269677
+
+#VLSI #Semiconductor #ASIC #RTL #PhysicalDesign #Verification #Hiring
