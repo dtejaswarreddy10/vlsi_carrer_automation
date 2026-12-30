@@ -1,4 +1,4 @@
-New VLSI jobs (9 found) - daily update
+New VLSI jobs (17 found) - daily update
 
 Analog Devices:
 - Analog Design Engineer Intern | US, AZ, Chandler, East Elliot [Analog]
@@ -20,4 +20,9 @@ Analog Devices:
 - Senior Designer, PCB Layout Engineering | Thailand, Chon Buri
   https://analogdevices.wd1.myworkdayjobs.com/External/job/Thailand-Chon-Buri/Senior-Designer--PCB-Layout-Engineering_R269677
 
+Intel:
+- Senior EDA Design Automation Engineer - Digital Implementation | Malaysia, Penang
+  https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Senior-EDA-Design-Automation-Engineer---Digital-Implementation_JR0288233
+
++7 more on the website.
 #VLSI #Semiconductor #ASIC #RTL #PhysicalDesign #Verification #Hiring
