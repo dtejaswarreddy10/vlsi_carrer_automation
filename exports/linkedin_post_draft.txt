@@ -1,28 +1,27 @@
-New VLSI jobs (17 found) - daily update
+New VLSI jobs (10 found) - daily update
 
 Analog Devices:
-- Analog Design Engineer Intern | US, AZ, Chandler, East Elliot [Analog]
-  https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Analog-Design-Engineer-Intern_R2610180
-- Sr. Supervisor, PCB Layout Engineering | Philippines, Cavite (jp)
-  https://analogdevices.wd1.myworkdayjobs.com/External/job/Philippines-Cavite-jp/Sr-Supervisor--PCB-Layout-Engineering_R269754
-- Design Verification Engineering Intern | US, AZ, Chandler, East Elliot [Verification]
-  https://analogdevices.wd1.myworkdayjobs.com/External/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1
-- Staff Engineer, Design Verification Engineering | India, Bangalore, RMZ [Verification]
-  https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-RMZ/Staff-Engineer--Design-Verification-Engineering_R265644
-- Designer I, PCB Layout Engineering | Thailand, Chon Buri
-  https://analogdevices.wd1.myworkdayjobs.com/External/job/Thailand-Chon-Buri/Designer-I--PCB-Layout-Engineering_R269650
-- Associate Engineer, Industrial Engineering | Philippines, Cavite, GTC
-  https://analogdevices.wd1.myworkdayjobs.com/External/job/Philippines-Cavite-GTC/Associate-Engineer--Industrial-Engineering_R267581
-- Senior PCB Layout Design Engineer | US, MA, Chelmsford, Elizabeth
-  https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/Designer--PCB-Layout-Engineering_R267543
-- Associate PM, Project / Program Management (Admin) | Philippines, Cavite, GTC
-  https://analogdevices.wd1.myworkdayjobs.com/External/job/Philippines-Cavite-GTC/Associate-PM--Project---Program-Management--Admin-_R266513
-- Senior Designer, PCB Layout Engineering | Thailand, Chon Buri
-  https://analogdevices.wd1.myworkdayjobs.com/External/job/Thailand-Chon-Buri/Senior-Designer--PCB-Layout-Engineering_R269677
+- Associate Analyst, Finance Planning | Philippines, Cavite (jp)
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/Philippines-Cavite-jp/Associate-Analyst--Finance-Planning_R269593
+- Staff Engineer, Analog Design Engineerin | India, Bangalore, RMZ [Analog]
+  https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-RMZ/Staff-Engineer--Analog-Design-Engineerin_R268485
 
 Intel:
 - Senior EDA Design Automation Engineer - Digital Implementation | Malaysia, Penang
   https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Senior-EDA-Design-Automation-Engineer---Digital-Implementation_JR0288233
+- Memory Electrical Validation Engineer | Malaysia, Penang [Silicon]
+  https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Memory-Electrical-Validation-Engineer_JR0290361
+- E-Core (Atom) CPU Layout Design Engineer | 2 Locations
+  https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/E-Core--Atom--CPU-Layout-Design-Engineer_JR0287797
+- Analog Circuit Design Engineer | 4 Locations [Analog]
+  https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Analog-Circuit-Design-Engineer_JR0290094
+- Graduate Talent (Analog Mixed Signal Circuit Engineer) | Malaysia, Penang [Analog]
+  https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--Analog-Mixed-Signal-Circuit-Engineer-_JR0290389
+- Graduate Talent (Electrical and Software Validation Engineer) | Malaysia, Penang [Silicon]
+  https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Graduate-Talent--Electrical-and-Software-Validation-Engineer-_JR0290388
+- Layout Design Engineer | Malaysia, Penang
+  https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Layout-Design-Engineer_JR0290024
+- GPU Design Verification Engineer | Poland, Gdansk [Verification]
+  https://intel.wd1.myworkdayjobs.com/External/job/Poland-Gdansk/GPU-Design-Verification-Engineer_JR0289704
 
-+7 more on the website.
 #VLSI #Semiconductor #ASIC #RTL #PhysicalDesign #Verification #Hiring
